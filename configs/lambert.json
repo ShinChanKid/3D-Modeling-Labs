@@ -1,0 +1,43 @@
+{
+  "input": {
+    "file_name": "data/DepthMap_1.dat",
+    "xy_scale": 1.0,
+    "depth_scale": 1.0
+  },
+  "output": {
+    "file_name": "out/surface.stl",
+    "format": "stl",
+    "image": "out/lambert.bmp",
+    "width": 1000,
+    "height": 800
+  },
+  "reflection_model": {
+    "name": "lambert",
+    "ambient": 0.16,
+    "diffuse": 0.72,
+    "specular": 0.55,
+    "shininess": 22,
+    "roughness": 0.32,
+    "f0": 0.12,
+    "color": [
+      0.83,
+      0.76,
+      0.63
+    ]
+  },
+  "light": {
+    "direction": [
+      -0.45,
+      0.55,
+      0.8
+    ],
+    "intensity": 1.0
+  },
+  "camera": {
+    "position": [
+      330,
+      -380,
+      850
+    ]
+  }
+}
